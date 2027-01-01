@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do List</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <div class="slogan">Make Your Life organized</div>
+
+        <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <div class="todo">
+          <h2>
+            To-Do List <img src="images/to-do-list.png" alt="To do list" />
+          </h2>
+          <div class="task-counter">
+            <div class="counter-box">
+              <h3 id="total-tasks">0</h3>
+              <p>Total Tasks</p>
+            </div>
+
+            <div class="counter-box">
+              <h3 id="completed-tasks">0</h3>
+              <p>Completed</p>
+            </div>
+
+            <div class="counter-box">
+              <h3 id="pending-tasks">0</h3>
+              <p>Pending</p>
+            </div>
+          </div>
+          <div class="row">
+            <input type="text" id="input-box" placeholder="Add Your Task" />
+            <input type="date" id="due-date" />
+            <button onclick="addTask()">Add</button>
+          </div>
+          <ul class="list-container" id="list-container">
+            <li class="check">Task 1</li>
+            <li>Task 2</li>
+            <li>Task 3</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <h2>Om Gupta.</h2>
+      <p>Building the Web. Discovering Insights.</p>
+      <br />
+      <hr />
+      <br />
+      <small>Contact Me : 📩 om426474@gmail.com / ombhavans@gmail.com</small
+      ><br />
+      <small>Instagram : omgupta.93</small><br />
+      <small>© 2027 Om Gupta. All Rights Reserved.</small>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
