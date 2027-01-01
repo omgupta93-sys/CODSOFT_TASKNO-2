@@ -290,8 +290,11 @@ ul li > span:not(.task-text):hover {
   }
 
   .list-container li {
-    font-size: 13px;
-    padding: 12px;
+    font-size: 14px;
+    padding: 12px 45px 12px 48px;
+    min-height: 55px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
   }
 
   .edit-btn {
@@ -314,7 +317,6 @@ ul li > span:not(.task-text):hover {
   border-radius: 20px;
 }
 
-/* Mobile Header */
 
 @media (max-width: 480px) {
   .top {
@@ -335,8 +337,6 @@ body.dark-mode .container {
   transition: background 0.4s ease;
 }
 
-/* Main To-Do Card */
-
 body.dark-mode .todo {
   background: #171a2b;
   color: #ffffff;
@@ -347,8 +347,6 @@ body.dark-mode .todo h2 {
   color: #ffffff;
 }
 
-/* Task Counter */
-
 body.dark-mode .counter-box {
   background: #252a42;
 }
@@ -357,8 +355,6 @@ body.dark-mode .counter-box h3,
 body.dark-mode .counter-box p {
   color: #ffffff;
 }
-
-/* Input Fields */
 
 body.dark-mode .row input {
   background: #252a42;
@@ -373,8 +369,6 @@ body.dark-mode .row input::placeholder {
 body.dark-mode .row input[type="date"] {
   color-scheme: dark;
 }
-
-/* Task List */
 
 body.dark-mode .list-container li {
   color: #ffffff;
@@ -393,13 +387,9 @@ body.dark-mode .list-container li.check .task-text {
   text-decoration: line-through;
 }
 
-/* Due Date */
-
 body.dark-mode .due-date-text {
   color: #b5bfd5;
 }
-
-/* Edit Button */
 
 body.dark-mode .edit-btn {
   background: #343b5c;
@@ -410,13 +400,11 @@ body.dark-mode .edit-btn:hover {
   background: #4e085f;
 }
 
-/* Delete Button */
 
 body.dark-mode ul li > span:not(.task-text):hover {
   background: #343b5c;
 }
 
-/* Dark Mode Toggle */
 
 body.dark-mode .theme-toggle {
   background: #ffffff;
@@ -427,8 +415,6 @@ body.dark-mode .theme-toggle:hover {
   background: #dbeafe;
 }
 
-/* Footer */
-
 body.dark-mode .footer {
   background: #111426;
   color: #ffffff;
@@ -436,4 +422,101 @@ body.dark-mode .footer {
 
 body.dark-mode .footer hr {
   border-color: #414969;
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .todo {
+    width: 100%;
+    margin: 35px auto 20px;
+    padding: 22px 16px 35px;
+    border-radius: 25px;
+  }
+
+  .todo h2 {
+    font-size: 21px;
+    gap: 8px;
+  }
+
+  .todo h2 img {
+    width: 35px;
+    margin-left: 5px;
+  }
+
+
+  .row {
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 18px;
+    gap: 10px;
+  }
+
+  .row input[type="text"] {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .row input[type="date"] {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .row button {
+    padding: 12px 20px;
+  }
+
+  .list-container li {
+    padding: 12px 45px 12px 48px;
+    min-height: 55px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .list-container li::before {
+    left: 8px;
+    top: 12px;
+    width: 27px;
+    height: 27px;
+  }
+
+  .task-text {
+    display: inline;
+    font-size: 14px;
+    margin-right: 4px;
+  }
+
+  /* Due Date */
+
+  .due-date-text {
+    display: block;
+    margin: 5px 0 0;
+    font-size: 11px;
+  }
+
+  .edit-btn {
+    margin-left: 5px;
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+
+  ul li > span:not(.task-text) {
+    right: 0;
+    top: 7px;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+  }
+
+  .footer {
+    padding: 18px 10px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
 }
